@@ -881,6 +881,17 @@ nav {
     margin-bottom: 0;
 }
 
+.contact-details a {
+    color: inherit;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.contact-details a:hover {
+    color: var(--secondary-color);
+    text-decoration: underline;
+}
+
 /* ========================================
    ANIMATIONS & EFFECTS
    ======================================== */
