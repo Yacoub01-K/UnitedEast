@@ -72,7 +72,7 @@
           </span>
         </a>
 
-        <nav aria-label="Primary">
+        <nav aria-label="Primary" class="desktop-nav">
           <ul class="nav-links">
             <li><a href="/">Home</a></li>
             <li><a href="/kraft-paper/">Kraft Paper</a></li>
@@ -83,10 +83,24 @@
         </nav>
 
         <div class="header-actions">
-          <a href="/ar/paperboard/" class="lang-switch" lang="ar" hreflang="ar">العربية</a>
-          <a href="tel:+96265660510" class="btn-call">+962 6 5660510</a>
+          <div class="lang-group" role="group" aria-label="Language">
+            <span class="is-active" aria-current="true">EN</span>
+            <a href="/ar/paperboard/" lang="ar" hreflang="ar">AR</a>
+          </div>
+          <button type="button" class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav" onclick="var n=document.getElementById('mobile-nav');var o=n.classList.toggle('is-open');this.setAttribute('aria-expanded',String(o));">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+          </button>
         </div>
       </div>
+      <nav id="mobile-nav" aria-label="Mobile" class="mobile-nav">
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/kraft-paper/">Kraft Paper</a></li>
+          <li><a href="/paperboard/" aria-current="page">Paperboard</a></li>
+          <li><a href="/#products">All Products</a></li>
+          <li><a href="#contact" onclick="document.getElementById('mobile-nav').classList.remove('is-open')">Contact</a></li>
+        </ul>
+      </nav>
     </header>
 
     <main id="main">

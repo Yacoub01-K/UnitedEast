@@ -66,17 +66,17 @@
 
     <header class="site-header">
       <div class="container header-inner">
-        <a href="/" class="brand">
-          <img src="/logo.png" alt="شعار الشرق المتحد للتجارة" width="58" height="45" />
+        <a href="/?lang=ar" class="brand">
+          <img src="/logo.png" alt="United East Trading logo" width="58" height="45" />
           <span>
-            <span class="brand-name">الشرق المتحد للتجارة</span>
-            <span class="brand-sub">United East Trading · منذ 1993</span>
+            <span class="brand-name">United East</span>
+            <span class="brand-sub">Trading Est. 1993</span>
           </span>
         </a>
 
-        <nav aria-label="التنقل الرئيسي">
+        <nav aria-label="التنقل الرئيسي" dir="rtl" class="desktop-nav">
           <ul class="nav-links">
-            <li><a href="/">الرئيسية</a></li>
+            <li><a href="/?lang=ar">الرئيسية</a></li>
             <li><a href="/ar/kraft-paper/">ورق الكرافت</a></li>
             <li><a href="/ar/paperboard/" aria-current="page">الورق المقوى</a></li>
             <li><a href="#contact">تواصل معنا</a></li>
@@ -84,10 +84,23 @@
         </nav>
 
         <div class="header-actions">
-          <a href="/paperboard/" class="lang-switch" lang="en" hreflang="en">English</a>
-          <a href="tel:+96265660510" class="btn-call" dir="ltr">+962 6 5660510</a>
+          <div class="lang-group" role="group" aria-label="Language">
+            <a href="/paperboard/" lang="en" hreflang="en">EN</a>
+            <span class="is-active" aria-current="true">AR</span>
+          </div>
+          <button type="button" class="mobile-menu-btn" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobile-nav" onclick="var n=document.getElementById('mobile-nav');var o=n.classList.toggle('is-open');this.setAttribute('aria-expanded',String(o));">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+          </button>
         </div>
       </div>
+      <nav id="mobile-nav" aria-label="قائمة الجوال" class="mobile-nav">
+        <ul>
+          <li><a href="/?lang=ar">الرئيسية</a></li>
+          <li><a href="/ar/kraft-paper/">ورق الكرافت</a></li>
+          <li><a href="/ar/paperboard/" aria-current="page">الورق المقوى</a></li>
+          <li><a href="#contact" onclick="document.getElementById('mobile-nav').classList.remove('is-open')">تواصل معنا</a></li>
+        </ul>
+      </nav>
     </header>
 
     <main id="main">
